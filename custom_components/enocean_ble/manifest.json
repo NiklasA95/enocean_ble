@@ -1,0 +1,12 @@
+{
+  "domain": "enocean_ble",
+  "name": "EnOcean BLE",
+  "codeowners": [
+    "@NiklasA95"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/NiklasA95/enocean_ble",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/NiklasA95/enocean_ble/issues",
+  "version": "0.1.0"
+}
